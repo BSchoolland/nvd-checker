@@ -1,0 +1,13 @@
+{
+  "name": "nvd-checker",
+  "version": "1.0.0",
+  "description": "Check CPE values against NVD for vulnerabilities",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "wappalyzer": "file:../wappalyzer/src/drivers/npm"
+  }
+}
+
